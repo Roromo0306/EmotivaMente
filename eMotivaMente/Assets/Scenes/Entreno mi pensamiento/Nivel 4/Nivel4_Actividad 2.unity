@@ -247,15 +247,13 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Vais a pasar el d\xEDa con tu familia fuera de la ciudad. En la autopista
-    se ha formado un atasco porque hay muchos coches en el peaje. Tienes que ayudar
-    a regular este tr\xE1fico indicando donde tiene que ir cada coche. Para regular
-    el tr\xE1fico s\xF3lo tienes que hacer lo siguiente: \r\n-Cuando aparezca un
-    coche, aprieta el carril del peaje con tarjeta (izquierda)\r\n-Cuando aparezca
-    una moto, aprieta el carril del medio del peaje.\r\n-Cuando aparezca un cami\xF3n,
-    aprieta el carril del peaje de dinero en efectivo (derecha)\r\n-Cuando aparezcan
-    otros medios de transporte que no sean ni coche, ni moto, ni cami\xF3n, no tendr\xE1s
-    que hacer nada y desaparecer\xE1n\r\n"
+  m_text: "Vais a pasar el d\xEDa con tu familia fuera de la ciudad. \n\r\nEn la
+    autopista se ha formado un atasco porque hay muchos coches en el peaje. \r\n\nTienes
+    que ayudar a regular este tr\xE1fico indicando d\xF3nde tiene que ir cada veh\xEDculo.
+    \r\n\nPara regular el tr\xE1fico solo tienes que hacer lo siguiente: \r\n-Cuando
+    aparezca un coche, <b>aprieta el carril del peaje izquierdo con tarjeta.</b>\r\n-Cuando
+    aparezca una moto, <b>aprieta el carril del medio.</b>\r\n-Cuando aparezca un
+    cami\xF3n, <b>aprieta el carril del peaje derecho del dinero.</b>\r\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -289,7 +287,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 8
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -3469,7 +3467,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: bf8ec4bb99e95a44fbc4bac994153c3b, type: 3}
+  m_audioClip: {fileID: 8300000, guid: 40f60deeb0d6171419eb054be9e506c1, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1

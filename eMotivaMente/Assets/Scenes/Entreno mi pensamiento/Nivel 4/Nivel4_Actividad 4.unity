@@ -1787,7 +1787,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 6e797ba77d62307479c4788d11f777e0, type: 3}
+  m_audioClip: {fileID: 8300000, guid: 9b9b848f52010cf4a9a8349173ab9b11, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -3796,17 +3796,13 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Vas caminando por la ciudad y tienes que llegar a casa de unos amigos,
-    pero resulta que est\xE1s en un pa\xEDs que es un poco diferente, tendr\xE1s
-    que ir siguiendo unas pistas un poco especiales. Tendr\xE1s que estar muy atento
-    y hacer lo que se te dice, aunque sea lo contrario. Saldr\xE1n personas que van
-    corriendo, caminando, que est\xE1n parados o que van despacio. Tienes que apretar
-    en las im\xE1genes est\xE1ticas lo contrario de la persona que sale cada vez.\r\n-Cuando
-    salga una persona CORRIENDO \u2192 apretar figura de PARADO\r\n-Cuando salga
-    una persona PARADO  \u2192 apretar figura de CORRIENDO\r\n-Cuando salga una persona
-    que va CAMINANDO a la derecha \u2192 apretar figura de CAMINANDO a la izquierda\r\n-Cuando
-    salga una persona CAMINANDO a la izquierda \u2192 apretar figura de CAMINANDO
-    a la derecha\r\n"
+  m_text: "Tienes que llegar a casa de unos amigos andando por las calles de la ciudad,
+    pero tendr\xE1s que ir siguiendo unas pistas un poco especiales para llegar.
+    \r\n\nTendr\xE1s que estar <b>muy atento y dar la indicaci\xF3n concreta, aunque
+    sea lo contrario.</b>\r\n\n<b>Cuando salga la persona andando, no deber\xE1s
+    hacer nada</b>, la persona est\xE1 bien, caminando tranquilamente.\r\n\n<b>Cuando
+    salga la persona corriendo, deber\xE1s apretar el icono de andar.</b> \xA1No
+    se permite correr por las calles de esta ciudad!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3840,7 +3836,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 8
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0

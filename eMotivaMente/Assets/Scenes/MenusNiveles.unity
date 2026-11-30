@@ -156,8 +156,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000022888, y: 23}
-  m_SizeDelta: {x: 918.6607, y: 914.2517}
+  m_AnchoredPosition: {x: 17.3232, y: 0.72607}
+  m_SizeDelta: {x: 1269.2822, y: 1080.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &59508235
 MonoBehaviour:
@@ -576,8 +576,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 5.3396, y: 34.7581}
-  m_SizeDelta: {x: 518.9401, y: 477.7025}
+  m_AnchoredPosition: {x: 61, y: 16}
+  m_SizeDelta: {x: 840.1902, y: 591.791}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &465276775
 MonoBehaviour:
@@ -599,9 +599,14 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Encantado de conocerte. Bueno, antes de empezar, practicaremos un poco.
-    Te ayudar\xE1 a entender el juego y c\xF3mo funciona. \r\nEl juego eMotivaMente
-    tiene 3 niveles con 5 actividades en cada uno. \r\n\xBFEst\xE1s preparado? \r\n\xA1Empezamos!\r\n"
+  m_text: "Antes de empezar te explicar\xE9 un poco en qu\xE9 consiste el juego:
+    eMotivaMente est\xE1 formado por <b>tres niveles</b>, con <b>cinco actividades</b>
+    cada uno que tendr\xE1s que ir superando. Los tres niveles son: \n\nNivel 1.
+    El mundo al rev\xE9s \r\nNivel 2. Me organizo \r\nNivel 3. Estoy en la ciudad\r\n\nUna
+    vez superado un nivel, podremos pasar al siguiente. Antes de iniciar cada nivel
+    <b>deber\xE1s tocar el s\xEDmbolo de sonido</b>, al tocarlo se te explicar\xE1
+    en qu\xE9 consiste la actividad e incluso podr\xE1s <b>entrenarte con un ejemplo</b>.
+    \r\n\nBien, ahora ya podemos iniciar el juego! \xA1Adelante!\r\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -628,8 +633,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 38.4
-  m_fontSizeBase: 38.4
+  m_fontSize: 31.6
+  m_fontSizeBase: 31.6
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -983,8 +988,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 154, y: -243}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: 225.50351, y: -330}
+  m_SizeDelta: {x: 164.7405, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &648845132
 MonoBehaviour:

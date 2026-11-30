@@ -623,7 +623,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 5fb4baec46d8333489df854f23f32ef7, type: 3}
+  m_audioClip: {fileID: 8300000, guid: 84b8eadbc0e4bd44885d59ac6671d6de, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -1712,7 +1712,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 43}
+  m_AnchoredPosition: {x: 0, y: 126}
   m_SizeDelta: {x: 1143.6595, y: 392.2661}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &787595914
@@ -1735,14 +1735,14 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Imagina que t\xFA eres el cajero de este supermercado. Tienes una cola
-    de gente esperando. Observas que la gente se est\xE1 poniendo nerviosa y algunos
-    se est\xE1n intentando colar. Debes poner orden. Vamos a poner orden: \r\n-Cuando
-    veas que la persona que est\xE1 en la cola es amable y educada, d\xE9jala pasar
-    apretando la flecha azul de la izquierda.\r\n-Cuando veas que la persona que
-    est\xE1 en la cola es maleducada o se queja en exceso, ignorala y aprieta el
-    ojo del medio. \r\n-Cuando veas que la persona que est\xE1 en la cola se intenta
-    colar, no la dejes pasar y bloqueala apretando el signo prohibido de la derecha.\r\n"
+  m_text: "Imagina que t\xFA eres el cajero de este supermercado. \r\nTienes una
+    cola de gente esperando. \r\n\nObservas que la gente se est\xE1 poniendo nerviosa
+    y algunos se est\xE1n intentando colar. \r\n\nDebes poner orden: \r\nCuando veas
+    que la persona que est\xE1 en la cola es <b>amable y educada, d\xE9jala pasar
+    apretando la flecha azul.</b>\n\nCuando veas que la persona que est\xE1 en la
+    cola es <b>maleducada o se queja en exceso, ign\xF3rala y aprieta el ojo del
+    medio.</b> \r\n\nCuando veas que la persona que est\xE1 en la cola <b>se intenta
+    colar, no la dejes pasar y bloqu\xE9ala apretando el s\xEDmbolo de la derecha.</b>"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1776,7 +1776,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 8
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1805,7 +1805,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: -96.53613, y: 0, z: -200.49817, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
